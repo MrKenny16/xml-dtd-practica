@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nota [
+  <!ELEMENT nota (para, de, titulo, contenido)>
+  <!ELEMENT para (#PCDATA)>
+  <!ELEMENT de (#PCDATA)>
+  <!ELEMENT titulo (#PCDATA)>
+  <!ELEMENT contenido (#PCDATA)>
+]>
+<nota>
+  <para>Elena</para>
+  <de>Carlos</de>
+  <titulo>Recordatorio</titulo>
+  <contenido>No olvides la reunión de mañana a las 10:00.</contenido>
+</nota>
