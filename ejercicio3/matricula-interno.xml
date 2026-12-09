@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE matricula [
+  <!ELEMENT matricula (personal, pago)>
+  <!ELEMENT personal (dni, nombre, titulacion, curso_academico, domicilios)>
+  <!ELEMENT dni (#PCDATA)>
+  <!ELEMENT nombre (#PCDATA)>
+  <!ELEMENT titulacion (#PCDATA)>
+  <!ELEMENT curso_academico (#PCDATA)>
+  <!ELEMENT domicilios (domicilio+)>
+  <!ELEMENT domicilio (#PCDATA)>
+  <!ATTLIST domicilio tipo (familiar|habitual) #REQUIRED>
+  <!ELEMENT pago (tipo_matricula)>
+  <!ELEMENT tipo_matricula (#PCDATA)>
+]>
+<matricula>
+  <personal>
+    <dni>12345678A</dni>
+    <nombre>Sofía Ramírez López</nombre>
+    <titulacion>Ingeniería en Sistemas Computacionales</titulacion>
+    <curso_academico>2026-2027</curso_academico>
+    <domicilios>
+      <domicilio tipo="familiar">Calle Hidalgo 120, Col. Centro</domicilio>
+      <domicilio tipo="habitual">Avenida Reforma 45, Depto. 4</domicilio>
+    </domicilios>
+  </personal>
+  <pago>
+    <tipo_matricula>Ordinaria</tipo_matricula>
+  </pago>
+</matricula>
