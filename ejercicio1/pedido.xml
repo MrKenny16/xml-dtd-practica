@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pedido id="PED-2026-001">
+  <destinatario>Laura Martínez Gómez</destinatario>
+  <articulo cantidad="2">Teclado Mecánico Inalámbrico</articulo>
+  <direccion>
+    <calle>Avenida de la Constitución</calle>
+    <numero>42</numero>
+    <piso>3</piso>
+    <letra>B</letra>
+  </direccion>
+  <fecha_entrega>2026-12-15</fecha_entrega>
+</pedido>
